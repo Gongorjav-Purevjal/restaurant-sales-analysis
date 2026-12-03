@@ -175,7 +175,7 @@ The dashboard includes five KPI cards and six visualizations:
 
 Interactive location and month filters allow users to explore restaurant performance across different locations and time periods.
 
-Dashboard link and screenshot will be added after publication.
+**Interactive Dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/gongorjav.purevjal/viz/Restaurant_Sales_Performance_2025/RestaurantSalesPerformanceDashboard)
 
 ## Project Limitations
 
