@@ -177,6 +177,8 @@ Interactive location and month filters allow users to explore restaurant perform
 
 **Interactive Dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/gongorjav.purevjal/viz/Restaurant_Sales_Performance_2025/RestaurantSalesPerformanceDashboard)
 
+![Restaurant Sales Performance Dashboard](Restaurant%20Sales%20Performance%20Dashboard.png)
+
 ## Project Limitations
 
 - The analysis covers only one year of sales data.
